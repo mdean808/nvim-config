@@ -18,10 +18,7 @@ return {
       return vim.tbl_deep_extend("force", opts, {
         filesystem = {
           filtered_items = {
-            visible = false,
             hide_dotfiles = false,
-            hide_gitignored = true,
-            hide_hidden = true,
             hide_by_name = {
               ".DS_Store",
               "thumbs.db",

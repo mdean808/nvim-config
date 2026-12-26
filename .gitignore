@@ -1,2 +1,4 @@
 .DS_Store
 .claude/settings.local.json
+colors/dms.lua
+lua/lualine/themes/dms.lua
